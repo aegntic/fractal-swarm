@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="fractal-swarm — Autonomous Fractal Trading Swarm" width="100%" />
+</p>
+
 # Fractal Swarm Trader
 
 Autonomous crypto strategy optimization system. Uses multi-timeframe confluence analysis on Binance data with walk-forward validation, overnight grid search optimization, and paper trading with real market data.
